@@ -1,0 +1,134 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-image: url("../images/apples-7465439_1280.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+header {
+    background-color: rgba(220, 20, 60, 0.85);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 0.5rem;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: #ffe6e6;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+#home {
+    background: rgba(255,255,255,0.85);
+    margin: 2rem auto;
+    padding: 1.5rem;
+    max-width: 700px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-align: center;
+}
+
+#products {
+    max-width: 1100px;
+    margin: 2rem auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.card {
+    background: rgba(255,255,255,0.95);
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    padding: 1rem;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.price {
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+button {
+    background-color: #dc143c;
+    color: #fff;
+    border: none;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+button:hover {
+    background-color: #a71d2a;
+}
+
+#about, #contact {
+    background: rgba(255,255,255,0.9);
+    margin: 2rem auto;
+    padding: 1.5rem;
+    max-width: 800px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+label {
+    font-weight: 600;
+}
+input[type="text"], input[type="email"], textarea {
+    padding: 0.5rem;
+    border: 2px solid #dc143c;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+footer {
+    background-color: #dc143c;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
